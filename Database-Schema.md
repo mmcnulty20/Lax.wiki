@@ -76,7 +76,7 @@ Things you can join being "channels", "direct messages", and possibly (if I get 
    | message_id  | integer   | not null, index       |
    | created_at  | datetime  | not null              |
    | updated_at  | datetime  | not null              |
-5. Add workspaces table/functionality (would also require an admin table so there could be multiple, possibly removing admin_id from channels
+5. Add workspaces table/functionality (would also require an admin table so there could be multiple, possibly removing admin_id from channels, but adding workspace_id to channels instead
 
    **workspaces**
    | Column Name    | Data Type | Details                 |
