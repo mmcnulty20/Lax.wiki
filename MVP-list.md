@@ -5,15 +5,15 @@ Lax is a clone of the popular communication app Slack. Users may form or join ch
 * Users may securely sign up, sign in, and sign out.
 * A demo/guest account exists, allowing visitors to interact with the site without the barrier of creating an account
 * Most features cannot be accessed without being logged in (with the exception of a homepage)
-### 3. Live Chat (2 days)
-* Users can send and receive messages to channels or Direct Messages live
-* Users can see the chat history within DMs or channels they are a part of
-* Chat history updates for all members of a channel or DM without refreshing
-### 4. Channels (2 days)
+### 3. Channels (2 days)
 * Users can create new channels (making them the admin of that channel)
 * The admin of a channel can delete a channel
 * Messages are found within specific channels
 * Members of a channel can invite other users to that channel
+### 4. Live Chat (2 days)
+* Users can send and receive messages to channels or Direct Messages live
+* Users can see the chat history within DMs or channels they are a part of
+* Chat history updates for all members of a channel or DM without refreshing
 ### 5. Direct Messaging (2 days)
 * Users can search for and message specific other users
 * These messages will only be able to be viewed by the users involved
