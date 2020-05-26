@@ -9,6 +9,18 @@
 | created_at      | datetime  | not null                |
 | updated_at      | datetime  | not null                |
 
+### channels
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| topic       | string    | not null              |
+| admin_id    | integer   | not null, index       |
+| is_private  | boolean   | not null
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+
 ### messages
 | Column Name      | Data Type | Details               |
 |------------------|-----------|-----------------------|
@@ -19,16 +31,6 @@
 | author_id        | integer   | not null, index       |
 | created_at       | datetime  | not null              |
 | updated_at       | datetime  | not null              |
-
-### channels
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| topic       | string    | not null              |
-| admin_id    | integer   | not null, index       |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
 
 ### direct_messages
 | Column Name | Data Type | Details               |
