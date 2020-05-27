@@ -65,14 +65,14 @@ Things you can join being "channels", "direct messages", and possibly (if I get 
    | updated_at  | datetime  | not null              |
 2. Add online status to users table
 3. Add **viewed_messages** table
-   | Column Name | Data Type | Details               |
-   |-------------|-----------|-----------------------|
-   | id          | integer   | not null, primary key |
-   | user_id     | integer   | not null, index       |
-   | message_id  | integer   | not null, index       |
-   | viewed      | boolean   | not null              |
-   | created_at  | datetime  | not null              |
-   | updated_at  | datetime  | not null              |
+   | Column Name | Data Type | Details                  |
+   |-------------|-----------|--------------------------|
+   | id          | integer   | not null, primary key    |
+   | user_id     | integer   | not null, index          |
+   | message_id  | integer   | not null, index          |
+   | viewed      | boolean   | not null, default: false |
+   | created_at  | datetime  | not null                 |
+   | updated_at  | datetime  | not null                 |
 4. Add **pins** table/functionality
    | Column Name | Data Type | Details               |
    |-------------|-----------|-----------------------|
