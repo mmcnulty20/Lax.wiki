@@ -4,21 +4,22 @@
 | id              | integer   | not null, primary key   |
 | username        | string    | not null, index, unique |
 | email           | string    | not null, index, unique |
+| avatar_image    | string    | not null                |
 | password_digest | string    | not null                |
 | session_token   | string    | not null, index, unique |
 | created_at      | datetime  | not null                |
 | updated_at      | datetime  | not null                |
 
 ### channels
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| topic       | string    | not null              |
-| admin_id    | integer   | not null, index       |
-| is_private  | boolean   | not null
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| Column Name | Data Type | Details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| name        | string    | not null, index, unique |
+| topic       | string    | not null                |
+| admin_id    | integer   | not null, index         |
+| is_private  | boolean   | not null                |
+| created_at  | datetime  | not null                |
+| updated_at  | datetime  | not null                |
 
 
 ### messages
@@ -49,6 +50,8 @@
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
+   index on `[:joinable_id, :user_id], unique: true`
+
 Things you can join being "channels", "direct messages", and possibly (if I get there) "workspaces"
 
 
@@ -78,7 +81,7 @@ Things you can join being "channels", "direct messages", and possibly (if I get 
    | message_id  | integer   | not null, index       |
    | created_at  | datetime  | not null              |
    | updated_at  | datetime  | not null              |
-5. Add workspaces table/functionality (would also require an admin table so there could be multiple, possibly removing admin_id from channels, but adding workspace_id to channels instead
+5. Add workspaces table/functionality (would also require an admin table so there could be multiple, possibly removing admin_id from channels, but adding workspace_id to channels instead. Also change channel name indexing to be indexed on `[:workspace_id, :name], unique: true`
 
    **workspaces**
    | Column Name    | Data Type | Details                 |
