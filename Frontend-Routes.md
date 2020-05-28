@@ -22,11 +22,11 @@ The following ` Routes ` will be defined in the ` App ` Component, and will rend
     - ` SubHeader `
         - ` UserOptions `
             - ` Dropdown `
-        - ` LocationDetails ` (renders things like name/number of members/topic if a channel, for example)
+        - ` LocationDetails ` (renders things like name/number of members/topic if a channel, for example - basic ` LocationDetails ` component is the same for these, though sub-components vary)
     - ` Sidebar `
         - ` ChannelIndex `
         - ` DirectMessageIndex `
-    - ` Details ` (checks state and is rendered conditionally, renders things like user profiles or dm or channel details)
+    - ` Details ` (checks state and is rendered conditionally, renders things like user profiles or dm or channel details - basic ` Details ` component is the same for these, though sub-components vary)
 
 - **` / `** (exact)
     - Redirects to a user's main channel
