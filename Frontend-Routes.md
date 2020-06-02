@@ -30,12 +30,12 @@ The following ` Routes ` will be defined in the ` App ` Component, and will rend
 
 - **` / `** (exact)
     - Redirects to a user's main channel
-- **` /c:channelId `** (ie ` /c40213 ` )
+- **` /c/:channelId `** (ie ` /c40213 ` )
     - ` ChannelShow `
         - ` MessageIndex `
             - ` MessageIndexItem ` or  ` MessageForm ` (if editing a message)
     - ` MessageForm ` (new message)
-- **` /d:directMessageId `** (ie ` /d523 ` )
+- **` /d/:directMessageId `** (ie ` /d523 ` )
     - ` DirectMessageShow `
         - ` MessageIndex `
             - ` MessageIndexItem ` or  ` MessageForm ` (if editing a message)
