@@ -53,8 +53,8 @@
     - submits message for a direct_message
 * `PATCH /api/message/:id`
     - edits a message's body
-
-I'd like to add delete functionality, but it technically doesn't exist in Slack
+* `DELETE /api/message/:id`
+    - delete a message
 
 ### direct_messages
 * `GET /api/dms`
